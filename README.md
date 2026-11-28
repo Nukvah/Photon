@@ -121,12 +121,6 @@ each build (`scripts/gen-licenses.py`), from `Cargo.lock`, the jpegli sources an
 
 - Development plan, tech spec and UI mockups are kept in the project's Claude docs.
 
-## Support the project
-
-Photon is free and has no ads. If it saves you time, you can buy me a coffee on
-[Ko-fi](https://ko-fi.com/xzpy1). The app itself links only to this page (Settings > About Photon),
-because Google Play does not allow apps to link to outside payment pages.
-
 ## License
 
 Photon is free software: you can redistribute it and/or modify it under the terms of the
